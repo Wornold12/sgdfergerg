@@ -1,0 +1,9 @@
+{
+  "geode": "6.1.0",
+  "gd": { "win": "2.2091" },
+  "id": "nagibator.keyframe-curve-preview",
+  "name": "Keyframe Curve Preview",
+  "version": "v1.0.0",
+  "developer": "Nagibator",
+  "description": "Smooth keyframe path preview in the editor when Curve is enabled."
+}
